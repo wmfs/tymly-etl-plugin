@@ -1,3 +1,19 @@
+## [1.196.0](https://github.com/wmfs/tymly-etl-plugin/compare/v1.195.0...v1.196.0) (2026-12-21)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#864](https://github.com/wmfs/tymly-etl-plugin/issues/864)) ([27e2e52](https://github.com/wmfs/tymly-etl-plugin/commit/27e2e52b70bde75f96b533bfa62053322898f014))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#866](https://github.com/wmfs/tymly-etl-plugin/issues/866)) ([2cca21a](https://github.com/wmfs/tymly-etl-plugin/commit/2cca21abb5bb5df0adc7f318b93390705f2bea06))
+* **deps-dev:** update dependency glob to v14.0.7 ([#865](https://github.com/wmfs/tymly-etl-plugin/issues/865)) ([0adc791](https://github.com/wmfs/tymly-etl-plugin/commit/0adc79101e7dad97e049e8ea8cea706efe6202c3))
+* **deps-dev:** update dependency semantic-release to v26 ([#867](https://github.com/wmfs/tymly-etl-plugin/issues/867)) ([bdc9269](https://github.com/wmfs/tymly-etl-plugin/commit/bdc926984bb71e9572c6c93ad4baa762d40ea548))
+* **deps-dev:** update devdependencies (non-major) ([#868](https://github.com/wmfs/tymly-etl-plugin/issues/868)) ([fae25be](https://github.com/wmfs/tymly-etl-plugin/commit/fae25be406142903f8134e50ee7af256b2513047))
+* **deps:** update [@wmfs](https://github.com/wmfs) packages ([#869](https://github.com/wmfs/tymly-etl-plugin/issues/869)) ([ca0a8a1](https://github.com/wmfs/tymly-etl-plugin/commit/ca0a8a19f208e121326a4f96e77f6b588dc2f162))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([fd08ac9](https://github.com/wmfs/tymly-etl-plugin/commit/fd08ac9f88d9250dda3f43be17ea97b5c907da4e))
+* use wmfs/tymly-ci@1 [sc-34622] ([#863](https://github.com/wmfs/tymly-etl-plugin/issues/863)) ([2f597bd](https://github.com/wmfs/tymly-etl-plugin/commit/2f597bd256c9d244a582fc391a29c00012e55be5))
+
 ## [1.195.0](https://github.com/wmfs/tymly-etl-plugin/compare/v1.194.0...v1.195.0) (2026-11-18)
 
 ### Build system dependencies :hammer:
